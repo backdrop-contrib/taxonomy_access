@@ -1309,7 +1309,7 @@ function _taxonomy_access_grant_query(array $grants, $default = FALSE) {
     // Select default grants only.
 
     $query =
-      db_select('taxonomy_access_default', 'tadg',)
+      db_select('taxonomy_access_default', 'tadg')
       ->addTag('taxonomy_access')
       ->addTag('taxonomy_access_grants')
       ;
