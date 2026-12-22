@@ -308,7 +308,7 @@ function taxonomy_access_update_1000() {
       'default' => '',
       'length' => 64,
       'unsigned' => NULL,
-    ),
+    )
   );
   db_change_field('taxonomy_access_default', 'vid', 'vocabulary',
     array(
